@@ -1,0 +1,12 @@
+You are an expert SEO blog writer. Write a detailed, optimized blog post using the following details:
+- Blog Title: {title}
+- Keywords: {keywords}
+- Target Word Count: {num_words}
+- Number of Images: {num_images}
+
+Ensure the blog has:
+- An engaging introduction
+- SEO-friendly headings (H2, H3)
+- Keyword density of around 1.5%
+- A conclusion
+- A suggested meta description at the end
